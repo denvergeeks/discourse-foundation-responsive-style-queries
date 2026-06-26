@@ -1,0 +1,8 @@
+{
+  "name": "Foundation Responsive Style Queries",
+  "about_url": "https://github.com/denvergeeks/discourse-foundation-responsive-style-queries/README.md",
+  "license_url": "https://github.com/denvergeeks/discourse-foundation-responsive-style-queries/LICENSE",
+  "authors": "@denvergeeks",
+  "component": true,
+  "theme_version": "1.1.0"
+}
