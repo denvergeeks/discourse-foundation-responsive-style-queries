@@ -1,0 +1,29 @@
+enabled:
+  default: true
+  client: true
+
+responsive_mode:
+  default: "auto"
+  type: enum
+  choices:
+    - auto
+    - compact
+    - relaxed
+  client: true
+
+compact_width:
+  default: 56rem
+  client: true
+
+relaxed_width:
+  default: 78rem
+  client: true
+
+density_mode:
+  default: "auto"
+  type: enum
+  choices:
+    - auto
+    - compact
+    - relaxed
+  client: true
